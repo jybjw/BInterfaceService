@@ -1,0 +1,22 @@
+﻿C:\Program Files (x86)\MSBuild\Microsoft.Cpp\v4.0\V140\Microsoft.CppBuild.targets(392,5): warning MSB8028: The intermediate directory (F:\Project\BInterfaceService\BInterfaceService\prj\..\temp\Release\) contains files shared from another project (BInterfaceTestTool.vcxproj).  This can lead to incorrect clean and rebuild behavior.
+  Uic'ing ..\src\binterfacetesttool.ui...
+  Uic'ing ..\src\wgthiswnd.ui...
+  Uic'ing ..\src\dlgalarmtype.ui...
+  Uic'ing ..\src\wgtrp.ui...
+  Uic'ing ..\src\licensedlg.ui...
+  moc_binterfacetesttool.cpp
+  moc_dlgalarmtype.cpp
+  moc_wgthiswnd.cpp
+  moc_wgtrp.cpp
+  TcpServer.cpp
+  binterfacetesttool.cpp
+  dlgalarmtype.cpp
+  licensedlg.cpp
+..\src\licensedlg.cpp : warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  main.cpp
+  wgthiswnd.cpp
+  wgtrp.cpp
+  正在生成代码...
+  BInterfaceTestTool.vcxproj -> F:\Project\BInterfaceService\BInterfaceService\prj\..\temp\Release\BInterfaceService.exe
+  F:\Project\BInterfaceService\BInterfaceService\prj\..\temp\Release\BInterfaceService.exe
+  复制了 1 个文件

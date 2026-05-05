@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<config>
+	<login ip="192.168.43.150" port="5060" uas="010010000000000000" user="admin" password="123456" />
+	<uac   id="010010001301000000">
+			<camera id="010210000003020029" name="test001" />
+			<camera id="010210000003020030" name="test002" />
+	</uac>
+</config>
+
+

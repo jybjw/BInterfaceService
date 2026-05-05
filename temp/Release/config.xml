@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<config>
+	<DataBaseServer ip="192.168.1.40" port="1433" db="lzyai" user="sa" password="BJW@wx88.net" />
+	<login ip="192.168.1.7" port="5060" uas="010010000000000000" user="admin" password="12345" />
+	<uac   id="010010001301000000">
+			<camera id="010210000003020029" name="test001" />
+			<camera id="010210000003020030" name="test002" />
+	</uac>
+</config>
+
+
